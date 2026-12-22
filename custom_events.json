@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "e4578e4b-9554-40da-bcc2-f73675de4427",
+    "title": "Stutenkerlessen",
+    "start_date": "2027-01-23",
+    "start_time": "19:00",
+    "end_date": null,
+    "end_time": null,
+    "location": "Sterkrade Hallenbad",
+    "description": null
+  }
+]
