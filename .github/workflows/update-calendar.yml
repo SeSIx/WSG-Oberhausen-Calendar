@@ -1,0 +1,32 @@
+name: Update calendar
+
+on:
+  schedule:
+    # UTC. Four runs a day because GitHub often starts them hours late.
+    - cron: "23 4 * * *"
+    - cron: "41 10 * * *"
+    - cron: "37 16 * * *"
+    - cron: "52 21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - custom_events.json
+      - club.toml
+      - .github/workflows/update-calendar.yml
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # "stable" is main of the code repository after green tests.
+    uses: SeSIx/SGW-Essen-Calendar/.github/workflows/club-calendar.yml@feat/shared-workflow
+    with:
+      bot_name: WSGO Bot
+      bot_email: bot@wsg-oberhausen.local
