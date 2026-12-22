@@ -1,0 +1,173 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WSG Oberhausen//wsgo_calendar//DE
+X-WR-CALNAME:WSG Oberhausen Damen
+X-WR-CALDESC:Spiele der WSG Oberhausen\, Daten vom DSV
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026_225__2@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Vest 15:3 WSG Oberhausen 97/27 (Ruhrgebietsliga weiblich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20261112T191500Z
+DTEND:20261112T204500Z
+LOCATION:Hallenbad Herner Strasse\, Herner Str. 160\, 45659 Recklinghausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: 15:3\nSchiedsri
+ chter: Herrschaft\, Charlotte / Theis\, Christian\nDetails: https://dsvdat
+ en.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&Group=&LeagueKind=
+ L&GameID=2\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsv
+ daten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__8@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Oberhausen 97/27 : WSG Vest (Ruhrgebietsliga weiblich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270109T163000Z
+DTEND:20270109T180000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nSchied
+ srichter: Schütz\, Alexander / Kleinefeldt\, Maximilian\nDetails: https:/
+ /dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&Group=&Leag
+ ueKind=L&GameID=8\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: http
+ s://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__11@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:Duisburger SSC 09/20 : WSG Oberhausen 97/27 (Ruhrgebietsliga weibli
+ ch)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270128T190000Z
+DTEND:20270128T203000Z
+LOCATION:Kombibad Homberg\, Schillerstr. 162\, 47198 Duisburg
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nSchied
+ srichter: Theis\, Christian\nDetails: https://dsvdaten.dsv.de/Modules/WB/G
+ ame.aspx?Season=2026&LeagueID=225&Group=&LeagueKind=L&GameID=11\nLive: htt
+ ps://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdaten.dsv.de/Modules/
+ WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__12@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Oberhausen 97/27 : Duisburger SSC 09/20 (Ruhrgebietsliga weibli
+ ch)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270220T180000Z
+DTEND:20270220T193000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=12\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__1@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Oberhausen 97/27 : Düsseldorfer SC 1898 (Ruhrgebietsliga weibl
+ ich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270306T180000Z
+DTEND:20270306T193000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nSchied
+ srichter: Niewind\, Holger / Hümmelink\, Phil\nDetails: https://dsvdaten.
+ dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&Group=&LeagueKind=L&G
+ ameID=1\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdat
+ en.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__15@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:Düsseldorfer SC 1898 : WSG Oberhausen 97/27 (Ruhrgebietsliga weibl
+ ich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270314T164500Z
+DTEND:20270314T181500Z
+LOCATION:Rheinbad\, Europaplatz 1\, 40474 Düsseldorf
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=15\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__16@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Oberhausen 97/27 : SG Wasserball Essen (Ruhrgebietsliga weiblic
+ h)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270410T153000Z
+DTEND:20270410T170000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=16\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__20@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:WSG Oberhausen 97/27 : SG Wasserball Essen Masters (Ruhrgebietsliga
+  weiblich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270424T170000Z
+DTEND:20270424T183000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=20\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__28@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:SG Wasserball Essen Masters : WSG Oberhausen 97/27 (Ruhrgebietsliga
+  weiblich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270629T180000Z
+DTEND:20270629T193000Z
+LOCATION:Freibad Dellwig "Hesse"\, Scheppmannskamp 6\, 45357 Essen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=28\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_225__30@wsg-oberhausen.local
+DTSTAMP:20261222T131230Z
+SUMMARY:SG Wasserball Essen : WSG Oberhausen 97/27 (Ruhrgebietsliga weiblic
+ h)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270706T180000Z
+DTEND:20270706T193000Z
+LOCATION:Freibad Dellwig "Hesse"\, Scheppmannskamp 6\, 45357 Essen
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga weiblich\nErgebnis: geplant\nDetail
+ s: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=225&G
+ roup=&LeagueKind=L&GameID=30\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WSG Oberhausen//wsgo_calendar//DE
+X-WR-CALNAME:WSG Oberhausen U16
+X-WR-CALDESC:Spiele der WSG Oberhausen\, Daten vom DSV
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2026_362__4@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:Wassersportverein Schermbeck 12:10 WSG Oberhausen 97/27 (U16 Ruhrge
+ bietsliga mixed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20261213T133000Z
+DTEND:20261213T150000Z
+LOCATION:Hallenbad Schermbeck\, Weseler Straße 11\, 46514 Schermbeck
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: 12:10\nSchieds
+ richter: Talaga\, Ralf / Schütz\, Alexander\nDetails: https://dsvdaten.ds
+ v.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&Group=&LeagueKind=L&Gam
+ eID=4\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdaten
+ .dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__3@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:WSG Oberhausen 97/27 : Wassersportverein Schermbeck (U16 Ruhrgebiet
+ sliga mixed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270116T180000Z
+DTEND:20270116T193000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nSchie
+ dsrichter: Schilling\, Moritz / Güner\, Berk Kemal\nDetails: https://dsvd
+ aten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&Group=&LeagueKin
+ d=L&GameID=3\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://d
+ svdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__5@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:WSG Oberhausen 97/27 : SG Wasserball Essen (U16 Ruhrgebietsliga mix
+ ed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270306T150000Z
+DTEND:20270306T163000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&
+ Group=&LeagueKind=L&GameID=5\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__7@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:WSG Oberhausen 97/27 : SG Wasserball Essen (U16 Ruhrgebietsliga mix
+ ed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270417T170000Z
+DTEND:20270417T183000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&
+ Group=&LeagueKind=L&GameID=7\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__9@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:Wassersportverein Schermbeck : WSG Oberhausen 97/27 (U16 Ruhrgebiet
+ sliga mixed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270606T123000Z
+DTEND:20270606T140000Z
+LOCATION:Hallenbad Schermbeck\, Weseler Straße 11\, 46514 Schermbeck
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&
+ Group=&LeagueKind=L&GameID=9\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-P
+ ortal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__10@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:SG Wasserball Essen : WSG Oberhausen 97/27 (U16 Ruhrgebietsliga mix
+ ed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270618T180000Z
+DTEND:20270618T193000Z
+LOCATION:Freibad Dellwig "Hesse"\, Scheppmannskamp 6\, 45357 Essen
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&
+ Group=&LeagueKind=L&GameID=10\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
+ Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_362__11@wsg-oberhausen.local
+DTSTAMP:20261222T131447Z
+SUMMARY:WSG Oberhausen 97/27 : Wassersportverein Schermbeck (U16 Ruhrgebiet
+ sliga mixed)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270703T153000Z
+DTEND:20270703T170000Z
+LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
+DESCRIPTION:Wettbewerb: U16 Ruhrgebietsliga mixed\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=362&
+ Group=&LeagueKind=L&GameID=11\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
+ Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+END:VCALENDAR
