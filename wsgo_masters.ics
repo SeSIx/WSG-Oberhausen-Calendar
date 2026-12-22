@@ -9,8 +9,25 @@ X-PUBLISHED-TTL:PT12H
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
+UID:2026_212__4@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:Wassersportverein Schermbeck II 13:12 WSG Oberhausen Masters (Ruhrg
+ ebietsliga männlich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20261129T133000Z
+DTEND:20261129T150000Z
+LOCATION:Hallenbad Schermbeck\, Weseler Straße 11\, 46514 Schermbeck
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: 13:12\nSchieds
+ richter: Gomes\, Joel / Güner\, Berk Kemal\nDetails: https://dsvdaten.dsv
+ .de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&Group=&LeagueKind=L&Game
+ ID=4\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdaten.
+ dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:2026_212__8@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : PSV Duisburg Masters (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -26,8 +43,25 @@ DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nSchie
 URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:2026_212__12@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:Wfr. 1912 Mülheim Masters : WSG Oberhausen Masters (Ruhrgebietslig
+ a männlich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270121T194500Z
+DTEND:20270121T211500Z
+LOCATION:Hallenbad Süd\, An den Sportstätten 2\, 45468 Mülheim (Ruhr)
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nSchie
+ dsrichter: Talaga\, Ralf\nDetails: https://dsvdaten.dsv.de/Modules/WB/Game
+ .aspx?Season=2026&LeagueID=212&Group=&LeagueKind=L&GameID=12\nLive: https:
+ //lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdaten.dsv.de/Modules/WB/
+ Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:2026_212__3@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : WSG Oberhausen 97/27 (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -44,7 +78,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__17@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : Duisburger SV 1898 IV (Ruhrgebietsliga mä
  nnlich)
 STATUS:CONFIRMED
@@ -60,7 +94,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__19@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : Wassersportverein Schermbeck II (Ruhrgebie
  tsliga männlich)
 STATUS:CONFIRMED
@@ -76,7 +110,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__25@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen 97/27 : WSG Oberhausen Masters (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -92,7 +126,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__26@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : Wfr. 1912 Mülheim Masters (Ruhrgebietslig
  a männlich)
 STATUS:CONFIRMED
@@ -107,8 +141,25 @@ DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
 URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:2026_212__6@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:Duisburger SV 1898 IV : WSG Oberhausen Masters (Ruhrgebietsliga mä
+ nnlich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270314T140000Z
+DTEND:20270314T153000Z
+LOCATION:Schwimmstadion\, Margaretenstraße 11\, 47051 Duisburg
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nSchie
+ dsrichter: Blattau\, Rainer / Petrov\, Michael\nDetails: https://dsvdaten.
+ dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&Group=&LeagueKind=L&G
+ ameID=6\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-Portal: https://dsvdat
+ en.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:2026_212__28@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : Duisburger SV 1898 III (Ruhrgebietsliga m
  ännlich)
 STATUS:CONFIRMED
@@ -123,8 +174,41 @@ DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
 URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:2026_212__30@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:PSV Duisburg Masters : WSG Oberhausen Masters (Ruhrgebietsliga män
+ nlich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270409T181500Z
+DTEND:20270409T194500Z
+LOCATION:Allwetterbad Walsum\, Scholte-Rahm-Straße 21\, 47178 Duisburg Wal
+ sum
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&
+ Group=&LeagueKind=L&GameID=30\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
+ Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_212__45@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:ASC Duisburg IV : WSG Oberhausen Masters (Ruhrgebietsliga männlich
+ )
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270606T160000Z
+DTEND:20270606T173000Z
+LOCATION:Schwimmstadion\, Margaretenstraße 11\, 47051 Duisburg
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&
+ Group=&LeagueKind=L&GameID=45\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
+ Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:2026_212__52@wsg-oberhausen.local
-DTSTAMP:20261222T131512Z
+DTSTAMP:20261222T220221Z
 SUMMARY:WSG Oberhausen Masters : ASC Duisburg IV (Ruhrgebietsliga männlich
  )
 STATUS:CONFIRMED
@@ -135,6 +219,22 @@ LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
 DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
  ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&
  Group=&LeagueKind=L&GameID=52\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
+ Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026_212__54@wsg-oberhausen.local
+DTSTAMP:20261222T220221Z
+SUMMARY:Duisburger SV 1898 III : WSG Oberhausen Masters (Ruhrgebietsliga m
+ ännlich)
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+DTSTART:20270630T183000Z
+DTEND:20270630T200000Z
+LOCATION:Inselbad DSV 98\, Inselbad DSV 98\, 47055 Duisburg
+DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
+ ls: https://dsvdaten.dsv.de/Modules/WB/Game.aspx?Season=2026&LeagueID=212&
+ Group=&LeagueKind=L&GameID=54\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
  Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
