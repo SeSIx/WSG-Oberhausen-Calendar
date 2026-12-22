@@ -26,7 +26,7 @@ concurrency:
 jobs:
   update:
     # "stable" is main of the code repository after green tests.
-    uses: SeSIx/SGW-Essen-Calendar/.github/workflows/club-calendar.yml@feat/shared-workflow
+    uses: SeSIx/SGW-Essen-Calendar/.github/workflows/club-calendar.yml@stable
     with:
       bot_name: WSGO Bot
       bot_email: bot@wsg-oberhausen.local
