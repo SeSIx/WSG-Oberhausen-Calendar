@@ -10,7 +10,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2026_366__32@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SG Wasserball Hagen 25:17 WSG Oberhausen 97/27 II (Kreisliga Westfa
  len mixed)
 STATUS:CONFIRMED
@@ -27,7 +27,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__26@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:Schwimmfr. Unna 01/10 : WSG Oberhausen 97/27 II (Kreisliga Westfale
  n mixed)
 STATUS:CONFIRMED
@@ -44,7 +44,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__3@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen Masters : WSG Oberhausen 97/27 (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -61,7 +61,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__5@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:Wassersportverein Schermbeck II : WSG Oberhausen 97/27 (Ruhrgebiets
  liga männlich)
 STATUS:CONFIRMED
@@ -78,7 +78,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__9@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SC Coesfeld 1951 II (Kreisliga Westfalen 
  mixed)
 STATUS:CONFIRMED
@@ -95,7 +95,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__14@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : Duisburger SV 1898 IV (Ruhrgebietsliga männ
  lich)
 STATUS:CONFIRMED
@@ -111,7 +111,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__10@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SV Gladbeck 1913 II (Kreisliga Westfalen 
  mixed)
 STATUS:CONFIRMED
@@ -127,7 +127,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__16@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:PSV Duisburg Masters : WSG Oberhausen 97/27 (Ruhrgebietsliga männl
  ich)
 STATUS:CONFIRMED
@@ -144,7 +144,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__20@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : Duisburger SV 1898 III (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -160,7 +160,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__25@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : WSG Oberhausen Masters (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -176,7 +176,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__11@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SV Kamen 1891 (Kreisliga Westfalen mixed)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -191,7 +191,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__12@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : Schwimmfr. Unna 01/10 (Kreisliga Westfale
  n mixed)
 STATUS:CONFIRMED
@@ -207,7 +207,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__32@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:Duisburger SV 1898 III : WSG Oberhausen 97/27 (Ruhrgebietsliga män
  nlich)
 STATUS:CONFIRMED
@@ -223,7 +223,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__35@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : Wassersportverein Schermbeck II (Ruhrgebiets
  liga männlich)
 STATUS:CONFIRMED
@@ -239,7 +239,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__13@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SG Wasserball Hagen (Kreisliga Westfalen 
  mixed)
 STATUS:CONFIRMED
@@ -255,7 +255,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__45@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SV Derne 1949 II : WSG Oberhausen 97/27 II (Kreisliga Westfalen mix
  ed)
 STATUS:CONFIRMED
@@ -271,7 +271,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__69@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SV Westfalen Dortmund 1896 II : WSG Oberhausen 97/27 II (Kreisliga 
  Westfalen mixed)
 STATUS:CONFIRMED
@@ -287,7 +287,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__42@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:ASC Duisburg IV : WSG Oberhausen 97/27 (Ruhrgebietsliga männlich)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -302,7 +302,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__60@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SV Kamen 1891 : WSG Oberhausen 97/27 II (Kreisliga Westfalen mixed)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -317,7 +317,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__54@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SV Gladbeck 1913 II : WSG Oberhausen 97/27 II (Kreisliga Westfalen 
  mixed)
 STATUS:CONFIRMED
@@ -333,7 +333,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__14@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SV Blau-Weiß Bochum IV (Kreisliga Westfa
  len mixed)
 STATUS:CONFIRMED
@@ -349,7 +349,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__46@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:Duisburger SV 1898 IV : WSG Oberhausen 97/27 (Ruhrgebietsliga männ
  lich)
 STATUS:CONFIRMED
@@ -365,7 +365,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__22@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:SC Coesfeld 1951 II : WSG Oberhausen 97/27 II (Kreisliga Westfalen 
  mixed)
 STATUS:CONFIRMED
@@ -381,7 +381,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__47@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : Wfr. 1912 Mülheim Masters (Ruhrgebietsliga 
  männlich)
 STATUS:CONFIRMED
@@ -397,7 +397,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__15@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SV Derne 1949 II (Kreisliga Westfalen mix
  ed)
 STATUS:CONFIRMED
@@ -413,7 +413,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__50@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : ASC Duisburg IV (Ruhrgebietsliga männlich)
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -428,7 +428,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__51@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:Wfr. 1912 Mülheim Masters : WSG Oberhausen 97/27 (Ruhrgebietsliga 
  männlich)
 STATUS:CONFIRMED
@@ -444,7 +444,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_366__16@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 II : SV Westfalen Dortmund 1896 II (Kreisliga 
  Westfalen mixed)
 STATUS:CONFIRMED
@@ -460,7 +460,7 @@ URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2026_212__55@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
+DTSTAMP:20261222T131852Z
 SUMMARY:WSG Oberhausen 97/27 : PSV Duisburg Masters (Ruhrgebietsliga männl
  ich)
 STATUS:CONFIRMED
@@ -473,15 +473,5 @@ DESCRIPTION:Wettbewerb: Ruhrgebietsliga männlich\nErgebnis: geplant\nDetai
  Group=&LeagueKind=L&GameID=55\nLive: https://lizenz.dsv.de/Live.aspx\nDSV-
  Portal: https://dsvdaten.dsv.de/Modules/WB/Index.aspx
 URL:https://dsvdaten.dsv.de/Modules/WB/Index.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:custom-a6a99653-512a-49c2-96eb-ab0f047500cd@wsg-oberhausen.local
-DTSTAMP:20261222T153547Z
-SUMMARY:Testtermin (wird gleich gelöscht)
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-DTSTART:20270730T160000Z
-DTEND:20270730T180000Z
-LOCATION:AquaPark Oberhausen\, Heinz-Schleußer-Str. 1\, 46047 Oberhausen
 END:VEVENT
 END:VCALENDAR
